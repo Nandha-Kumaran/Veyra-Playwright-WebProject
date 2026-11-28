@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="VEYRA Playwright demo">
+  <rect width="1200" height="300" fill="#0B0C0E"/>
+  <g stroke="#1F2227" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300"/>
+  </g>
+  <text x="72" y="118" fill="#F2F3F5" font-family="Inter Tight, Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="6">VEYRA</text>
+  <text x="72" y="176" fill="#F2F3F5" font-family="Inter Tight, Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="600">Playwright + TypeScript test framework</text>
+  <text x="72" y="222" fill="#9BA1AA" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="20">demo project · web e-commerce · CI on GitHub Actions</text>
+  <g transform="translate(900 92)" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="18">
+    <rect width="236" height="116" rx="12" fill="#121418" stroke="#2A2E34"/>
+    <circle cx="28" cy="34" r="7" fill="#5CF28A"/><text x="46" y="40" fill="#5CF28A">login ✓</text>
+    <circle cx="28" cy="62" r="7" fill="#5CF28A"/><text x="46" y="68" fill="#5CF28A">cart ✓</text>
+    <circle cx="28" cy="90" r="7" fill="#5CF28A"/><text x="46" y="96" fill="#5CF28A">checkout ✓</text>
+  </g>
+</svg>

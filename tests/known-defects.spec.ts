@@ -8,7 +8,7 @@ import { buildCustomer } from '@data/customers';
  * CORRECT behaviour and are marked `test.fail()`, so they:
  *   - stay green while the bug exists (an expected failure), and
  *   - turn red the moment the bug is fixed, prompting someone to remove the marker.
- * This is how VEYRA tracks known defects without muting the suite.
+ * This is how Nivrelo tracks known defects without muting the suite.
  */
 test.use({ storageState: SIGNED_OUT });
 

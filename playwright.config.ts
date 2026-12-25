@@ -2,8 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 import path from 'node:path';
 
 /**
- * VEYRA Playwright demo — test runner configuration.
- * Author: Nandha Kumar, Founder, VEYRA.
+ * Nivrelo Playwright demo — test runner configuration.
+ * Author: Nandha Kumar, Founder, Nivrelo.
  */
 export const STORAGE_STATE = path.join(__dirname, '.auth/standard-user.json');
 

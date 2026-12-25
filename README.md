@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="VEYRA Playwright demo" width="100%">
+  <img src="docs/banner.svg" alt="Nivrelo Playwright demo" width="100%">
 </p>
 
 <p align="center">
@@ -10,9 +10,9 @@
   <img alt="Licence" src="https://img.shields.io/badge/licence-MIT-5CF28A?labelColor=0B0C0E">
 </p>
 
-# VEYRA Playwright demo
+# Nivrelo Playwright demo
 
-A production-style web test automation framework, built in public by **VEYRA** to show how we test the software we ship. It drives a real e-commerce storefront through login, catalogue, cart and checkout on four browser profiles, checks accessibility, and runs on every push in GitHub Actions.
+A production-style web test automation framework, built in public by **Nivrelo** to show how we automate tests. It drives a real e-commerce storefront through login, catalogue, cart and checkout on four browser profiles, checks accessibility, and runs on every push in GitHub Actions.
 
 > **This is a demo project.** It tests [Swag Labs](https://www.saucedemo.com), a public demo store that Sauce Labs provides for practising test automation. It is not a client engagement.
 
@@ -104,8 +104,8 @@ To point the suite at another environment, copy `.env.example` and set `BASE_URL
 
 ## Author
 
-Built by **Nandha Kumar**, Founder of [VEYRA](https://github.com/Nandha-Kumaran) ([@Nandha-Kumaran](https://github.com/Nandha-Kumaran)).
+Built by **Nandha Kumar**, Founder of [Nivrelo](https://nivrelo.pages.dev) ([@Nandha-Kumaran](https://github.com/Nandha-Kumaran)).
 
-VEYRA designs, builds and tests websites, web apps and mobile apps, and tests every release automatically before it reaches users. A companion mobile demo, [Veyra-Mobile-Appium](https://github.com/Nandha-Kumaran/Veyra-Mobile-Appium) (Java + Appium), is being built alongside this one.
+Nivrelo is a test automation consultancy. We build Playwright and Appium test suites, move Selenium suites to Playwright, set up frameworks and CI/CD, and maintain tests every month. The studio was called VEYRA until November 2026, so the repository names still use the old name. A companion mobile demo, [Veyra-Mobile-Appium](https://github.com/Nandha-Kumaran/Veyra-Mobile-Appium) (Java + Appium), shows the same approach on Android.
 
-Licensed under the [MIT licence](LICENSE). Swag Labs is provided by Sauce Labs for practice and is not affiliated with VEYRA.
+Licensed under the [MIT licence](LICENSE). Swag Labs is provided by Sauce Labs for practice and is not affiliated with Nivrelo.

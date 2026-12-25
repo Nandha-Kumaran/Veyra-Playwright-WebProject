@@ -2,8 +2,8 @@
   "name": "veyra-playwright-webproject",
   "version": "1.0.0",
   "private": true,
-  "description": "VEYRA showcase: a production-style Playwright + TypeScript test framework for a demo e-commerce web app.",
-  "author": "Nandha Kumar (Founder, VEYRA)",
+  "description": "Nivrelo showcase: a production-style Playwright + TypeScript test framework for a demo e-commerce web app.",
+  "author": "Nandha Kumar (Founder, Nivrelo)",
   "license": "MIT",
   "scripts": {
     "test": "playwright test",
